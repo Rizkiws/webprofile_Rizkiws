@@ -1,0 +1,182 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background: #0d0d0d;
+    color: #e6e6e6;
+    line-height: 1.7;
+}
+
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.navbar {
+    width: 100%;
+    position: sticky;
+    top: 0;
+    background: rgba(15, 15, 15, 0.85);
+    backdrop-filter: blur(10px);
+    padding: 15px 0;
+    z-index: 1000;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 700;
+    color: #00a6ff;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: #fff;
+}
+
+.navbar nav {
+    float: right;
+    margin-top: -28px;
+}
+
+.navbar nav a {
+    margin-left: 25px;
+    text-decoration: none;
+    font-size: 15px;
+    color: #d1d1d1;
+    transition: 0.3s;
+}
+
+.navbar nav a:hover {
+    color: #00a6ff;
+}
+
+.hero {
+    padding: 80px 0;
+}
+
+.hero-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.hero-text {
+    width: 55%;
+    padding: 12px 80px;
+
+}
+
+.hero-text h1 {
+    font-size: 40px;
+    font-weight: 700;
+}
+
+.hero-text h1 span {
+    color: #00a6ff;
+}
+
+.desc {
+    margin: 15px 0;
+    opacity: 0.85;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background: #00a6ff;
+    color: white;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 8px;
+    margin-top: 15px;
+}
+
+.btn:hover {
+    background: #0086d1;
+}
+
+.hero-img img {
+    width: 350px;
+    margin-right: 40px;
+    border-radius: 15px;
+}
+
+
+.section-title {
+    text-align: center;
+    margin-bottom: 35px;
+    font-size: 28px;
+    font-weight: 700;
+    color: #00a6ff;
+}
+
+
+.edu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+    padding: 0 20px;
+}
+
+.edu-card {
+    background: #111;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #1f1f1f;
+}
+
+
+
+.year {
+    margin-top: 10px;
+    color: #00a6ff;
+}
+
+
+.skills-section {
+    margin-top: 70px;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    padding: 12px 20px;
+}
+
+.skill-card {
+    background: #111;
+    padding: 18px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    font-weight: 600;
+    border: 1px solid transparent;
+}
+
+.skill-card i {
+    margin-right: 12px;
+    font-size: 20px;
+    color: #00a6ff;
+}
+
+
+.footer {
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 60px;
+    background: #111;
+    color: #777;
+    font-size: 14px;
+}
+
+
+
